@@ -36,16 +36,6 @@ export default function Footer() {
                   Let&apos;s talk
                 </Link>
               </li>
-              <li>
-                <a
-                  href="https://www.linkedin.com/in/mathiasdorr"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="hover:text-teal transition-colors"
-                >
-                  LinkedIn
-                </a>
-              </li>
             </ul>
           </div>
         </div>
