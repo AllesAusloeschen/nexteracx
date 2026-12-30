@@ -8,7 +8,7 @@ export default function ClosingCTA() {
         <h2 className="text-3xl md:text-4xl font-bold tracking-tight mb-4">
           Ready to build what&apos;s next?
         </h2>
-        <p className="text-gray-400 text-lg mb-8 max-w-2xl mx-auto">
+        <p className="text-gray-400 text-lg mb-8 max-w-2xl mx-auto text-balance">
           Tell us where your customer experience is today. We&apos;ll show you
           what it could be.
         </p>

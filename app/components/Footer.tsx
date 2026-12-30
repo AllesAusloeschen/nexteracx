@@ -8,7 +8,7 @@ export default function Footer() {
           {/* Brand */}
           <div>
             <Link href="/" className="text-xl font-bold tracking-tight">
-              NextEra<span className="text-teal">CX</span>
+              NextEra<span className="text-teal-on-navy">CX</span>
             </Link>
             <p className="mt-3 text-sm text-gray-400 max-w-xs">
               Helping DTC, CPG, subscription, and SaaS companies move to
@@ -20,10 +20,10 @@ export default function Footer() {
           <div>
             <h3 className="text-sm font-semibold uppercase tracking-wider mb-4">Navigation</h3>
             <ul className="space-y-2 text-sm text-gray-400">
-              <li><Link href="/" className="hover:text-teal transition-colors">Home</Link></li>
-              <li><Link href="/services" className="hover:text-teal transition-colors">Services</Link></li>
-              <li><Link href="/about" className="hover:text-teal transition-colors">About</Link></li>
-              <li><Link href="/contact" className="hover:text-teal transition-colors">Contact</Link></li>
+              <li><Link href="/" className="hover:text-teal-on-navy transition-colors">Home</Link></li>
+              <li><Link href="/services" className="hover:text-teal-on-navy transition-colors">Services</Link></li>
+              <li><Link href="/about" className="hover:text-teal-on-navy transition-colors">About</Link></li>
+              <li><Link href="/contact" className="hover:text-teal-on-navy transition-colors">Contact</Link></li>
             </ul>
           </div>
 
@@ -32,7 +32,7 @@ export default function Footer() {
             <h3 className="text-sm font-semibold uppercase tracking-wider mb-4">Get in Touch</h3>
             <ul className="space-y-2 text-sm text-gray-400">
               <li>
-                <Link href="/contact" className="hover:text-teal transition-colors">
+                <Link href="/contact" className="hover:text-teal-on-navy transition-colors">
                   Let&apos;s talk
                 </Link>
               </li>

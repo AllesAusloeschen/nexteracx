@@ -28,7 +28,7 @@ export default function AboutPage() {
       <section className="bg-navy text-white">
         <div className="mx-auto max-w-6xl px-6 lg:px-8 py-20 md:py-28">
           <div className="max-w-3xl">
-            <p className="text-teal text-sm font-semibold uppercase tracking-wider mb-4">
+            <p className="text-teal-on-navy text-sm font-semibold uppercase tracking-wider mb-4">
               About
             </p>
             <h1 className="text-4xl md:text-5xl font-bold tracking-tight leading-tight">
@@ -80,12 +80,7 @@ export default function AboutPage() {
             title="How we work."
           />
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
-            <div className="text-center p-6">
-              <div className="flex h-12 w-12 items-center justify-center rounded-lg bg-teal/10 text-teal mx-auto mb-4">
-                <svg className="h-6 w-6" fill="none" viewBox="0 0 24 24" strokeWidth={1.5} stroke="currentColor">
-                  <path strokeLinecap="round" strokeLinejoin="round" d="M3.75 3v11.25A2.25 2.25 0 006 16.5h2.25M3.75 3h-1.5m1.5 0h16.5m0 0h1.5m-1.5 0v11.25A2.25 2.25 0 0118 16.5h-2.25m-7.5 0h7.5m-7.5 0l-1 3m8.5-3l1 3m0 0l.5 1.5m-.5-1.5h-9.5m0 0l-.5 1.5" />
-                </svg>
-              </div>
+            <div className="border-t-2 border-teal pt-6">
               <h3 className="text-lg font-semibold text-navy mb-2">
                 Foundations first
               </h3>
@@ -94,12 +89,7 @@ export default function AboutPage() {
                 clear rules come before automation.
               </p>
             </div>
-            <div className="text-center p-6">
-              <div className="flex h-12 w-12 items-center justify-center rounded-lg bg-teal/10 text-teal mx-auto mb-4">
-                <svg className="h-6 w-6" fill="none" viewBox="0 0 24 24" strokeWidth={1.5} stroke="currentColor">
-                  <path strokeLinecap="round" strokeLinejoin="round" d="M7.5 21L3 16.5m0 0L7.5 12M3 16.5h13.5m0-13.5L21 7.5m0 0L16.5 12M21 7.5H7.5" />
-                </svg>
-              </div>
+            <div className="border-t-2 border-teal pt-6">
               <h3 className="text-lg font-semibold text-navy mb-2">
                 Design the handoff
               </h3>
@@ -108,12 +98,7 @@ export default function AboutPage() {
                 trust you.
               </p>
             </div>
-            <div className="text-center p-6">
-              <div className="flex h-12 w-12 items-center justify-center rounded-lg bg-teal/10 text-teal mx-auto mb-4">
-                <svg className="h-6 w-6" fill="none" viewBox="0 0 24 24" strokeWidth={1.5} stroke="currentColor">
-                  <path strokeLinecap="round" strokeLinejoin="round" d="M2.25 18L9 11.25l4.306 4.307a11.95 11.95 0 015.814-5.519l2.74-1.22m0 0l-5.94-2.28m5.94 2.28l-2.28 5.941" />
-                </svg>
-              </div>
+            <div className="border-t-2 border-teal pt-6">
               <h3 className="text-lg font-semibold text-navy mb-2">
                 Test, don&apos;t trust
               </h3>
@@ -122,12 +107,7 @@ export default function AboutPage() {
                 sent.
               </p>
             </div>
-            <div className="text-center p-6">
-              <div className="flex h-12 w-12 items-center justify-center rounded-lg bg-teal/10 text-teal mx-auto mb-4">
-                <svg className="h-6 w-6" fill="none" viewBox="0 0 24 24" strokeWidth={1.5} stroke="currentColor">
-                  <path strokeLinecap="round" strokeLinejoin="round" d="M16.023 9.348h4.992v-.001M2.985 19.644v-4.992m0 0h4.992m-4.993 0l3.181 3.183a8.25 8.25 0 0013.803-3.7M4.031 9.865a8.25 8.25 0 0113.803-3.7l3.181 3.182m0-4.991v4.99" />
-                </svg>
-              </div>
+            <div className="border-t-2 border-teal pt-6">
               <h3 className="text-lg font-semibold text-navy mb-2">
                 Get ahead of the customer
               </h3>

@@ -173,7 +173,7 @@ export default function ServicesPage() {
       <section className="bg-navy text-white">
         <div className="mx-auto max-w-6xl px-6 lg:px-8 py-20 md:py-28">
           <div className="max-w-3xl">
-            <p className="text-teal text-sm font-semibold uppercase tracking-wider mb-4">
+            <p className="text-teal-on-navy text-sm font-semibold uppercase tracking-wider mb-4">
               Where CX is going
             </p>
             <h1 className="text-4xl md:text-5xl font-bold tracking-tight leading-tight">
@@ -239,7 +239,7 @@ export default function ServicesPage() {
                 <h2 className="text-2xl font-bold text-navy mb-2">
                   {service.title}
                 </h2>
-                <p className="font-semibold text-teal mb-4">{service.headline}</p>
+                <p className="font-semibold text-teal mb-4 text-balance">{service.headline}</p>
                 <ul className="space-y-3">
                   {service.items.map((item) => (
                     <li
@@ -313,7 +313,7 @@ export default function ServicesPage() {
                 <h3 className="text-lg font-semibold text-navy mb-2">
                   {outcome.title}
                 </h3>
-                <p className="text-gray-600 leading-relaxed">
+                <p className="text-gray-600 leading-relaxed text-balance">
                   {outcome.description}
                 </p>
               </div>

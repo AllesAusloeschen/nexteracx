@@ -67,12 +67,12 @@ export default function HomePage() {
       <section className="bg-navy text-white">
         <div className="mx-auto max-w-6xl px-6 lg:px-8 py-24 md:py-32">
           <div className="max-w-3xl">
-            <p className="text-teal text-sm font-semibold uppercase tracking-wider mb-4">
+            <p className="text-teal-on-navy text-sm font-semibold uppercase tracking-wider mb-4">
               For DTC, CPG, subscription, and SaaS companies
             </p>
             <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold tracking-tight leading-tight mb-6">
               The best support ticket is{" "}
-              <span className="text-teal">the one that never gets sent.</span>
+              <span className="text-teal-on-navy">the one that never gets sent.</span>
             </h1>
             <p className="text-lg md:text-xl text-gray-400 leading-relaxed mb-8 max-w-2xl">
               Customer experience is moving from reactive to proactive, from
@@ -109,7 +109,7 @@ export default function HomePage() {
       <section className="bg-white">
         <div className="mx-auto max-w-4xl px-6 lg:px-8 py-20 md:py-24 text-center">
           <SectionHeading title="Most support problems don't start in support." />
-          <p className="text-gray-600 text-lg leading-relaxed max-w-2xl mx-auto mb-8">
+          <p className="text-gray-600 text-lg leading-relaxed max-w-2xl mx-auto mb-8 text-balance">
             They start in fulfillment, product, marketing, and the systems in
             between. We connect those teams, fix the cause, and build an
             operation that holds up as you grow.
@@ -157,7 +157,7 @@ export default function HomePage() {
                 <h3 className="text-lg font-semibold text-navy mb-2">
                   {reason.title}
                 </h3>
-                <p className="text-gray-600 leading-relaxed">
+                <p className="text-gray-600 leading-relaxed text-balance">
                   {reason.description}
                 </p>
               </div>

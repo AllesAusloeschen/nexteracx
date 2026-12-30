@@ -51,7 +51,7 @@ export default function ContactForm() {
           id="name"
           name="name"
           required
-          className="w-full rounded-md border border-gray-200 px-4 py-2.5 text-sm text-charcoal placeholder:text-gray-400 focus:border-teal focus:ring-1 focus:ring-teal outline-none transition-colors"
+          className="w-full rounded-md border border-gray-200 px-4 py-2.5 text-sm text-charcoal placeholder:text-gray-600 focus:border-teal focus:ring-1 focus:ring-teal outline-none transition-colors"
           placeholder="Your name"
         />
       </div>
@@ -65,7 +65,7 @@ export default function ContactForm() {
           id="email"
           name="email"
           required
-          className="w-full rounded-md border border-gray-200 px-4 py-2.5 text-sm text-charcoal placeholder:text-gray-400 focus:border-teal focus:ring-1 focus:ring-teal outline-none transition-colors"
+          className="w-full rounded-md border border-gray-200 px-4 py-2.5 text-sm text-charcoal placeholder:text-gray-600 focus:border-teal focus:ring-1 focus:ring-teal outline-none transition-colors"
           placeholder="you@company.com"
         />
       </div>
@@ -78,7 +78,7 @@ export default function ContactForm() {
           type="text"
           id="company"
           name="company"
-          className="w-full rounded-md border border-gray-200 px-4 py-2.5 text-sm text-charcoal placeholder:text-gray-400 focus:border-teal focus:ring-1 focus:ring-teal outline-none transition-colors"
+          className="w-full rounded-md border border-gray-200 px-4 py-2.5 text-sm text-charcoal placeholder:text-gray-600 focus:border-teal focus:ring-1 focus:ring-teal outline-none transition-colors"
           placeholder="Your company"
         />
       </div>
@@ -92,7 +92,7 @@ export default function ContactForm() {
           name="message"
           required
           rows={5}
-          className="w-full rounded-md border border-gray-200 px-4 py-2.5 text-sm text-charcoal placeholder:text-gray-400 focus:border-teal focus:ring-1 focus:ring-teal outline-none transition-colors resize-y"
+          className="w-full rounded-md border border-gray-200 px-4 py-2.5 text-sm text-charcoal placeholder:text-gray-600 focus:border-teal focus:ring-1 focus:ring-teal outline-none transition-colors resize-y"
           placeholder="Tell us about your CX challenges..."
         />
       </div>
@@ -104,7 +104,7 @@ export default function ContactForm() {
       <button
         type="submit"
         disabled={status === "submitting"}
-        className="w-full rounded-md bg-teal px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-teal-dark disabled:opacity-60 disabled:cursor-not-allowed"
+        className="w-full rounded-md border-2 border-teal bg-white px-6 py-3 text-sm font-semibold text-teal transition-colors hover:bg-teal hover:text-white disabled:opacity-60 disabled:cursor-not-allowed"
       >
         {status === "submitting" ? "Sending..." : "Send Message"}
       </button>

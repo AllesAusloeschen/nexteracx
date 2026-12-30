@@ -3,8 +3,9 @@
 :root {
   --navy: #0f1729;
   --charcoal: #2d3748;
-  --teal: #0d9488;
-  --teal-dark: #0b7c72;
+  --teal: #0f766e;
+  --teal-dark: #115e59;
+  --teal-on-navy: #0d9488;
   --white: #ffffff;
   --gray-50: #f9fafb;
   --gray-100: #f3f4f6;
@@ -18,6 +19,7 @@
   --color-charcoal: var(--charcoal);
   --color-teal: var(--teal);
   --color-teal-dark: var(--teal-dark);
+  --color-teal-on-navy: var(--teal-on-navy);
   --color-gray-50: var(--gray-50);
   --color-gray-100: var(--gray-100);
   --color-gray-200: var(--gray-200);
@@ -35,6 +37,20 @@ body {
 /* Smooth scrolling */
 html {
   scroll-behavior: smooth;
+}
+
+/* Even line breaks: no lopsided headings or single words left on the last line */
+@layer base {
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+  }
+
+  p,
+  li {
+    text-wrap: pretty;
+  }
 }
 
 /* Focus styles for accessibility */
