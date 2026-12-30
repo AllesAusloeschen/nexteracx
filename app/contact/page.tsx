@@ -74,30 +74,11 @@ export default function ContactPage() {
                 Send a Message
               </h2>
               <p className="text-gray-600 mb-6">
-                Prefer to write? Send us the details and we will get back to you
-                within one business day.
+                Tell me a little about your brand and what&apos;s going on with
+                support. I&apos;ll get back to you personally within one business
+                day.
               </p>
               <ContactForm />
-
-              {/* Info */}
-              <div className="mt-10 grid grid-cols-1 sm:grid-cols-2 gap-6">
-                <div>
-                  <h3 className="text-sm font-semibold uppercase tracking-wider text-navy mb-2">
-                    Response Time
-                  </h3>
-                  <p className="text-gray-600 text-sm text-balance">
-                    Within one business day for all inquiries.
-                  </p>
-                </div>
-                <div>
-                  <h3 className="text-sm font-semibold uppercase tracking-wider text-navy mb-2">
-                    Location
-                  </h3>
-                  <p className="text-gray-600 text-sm text-balance">
-                    Remote / US-based
-                  </p>
-                </div>
-              </div>
             </div>
           </div>
         </div>
