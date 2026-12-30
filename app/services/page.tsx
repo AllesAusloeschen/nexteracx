@@ -17,20 +17,14 @@ export const metadata: Metadata = {
 
 const services = [
   {
-    id: "platform",
-    title: "Platform",
-    headline: "The right help desk, set up right.",
+    id: "platform-process",
+    title: "Platform & Process",
+    headline:
+      "The right help desk, set up right, with playbooks your team will use.",
     items: [
       "Help desk selection, setup, and optimization",
       "Migrations and integrations across help desk, ecommerce, subscription, and marketing tools",
       "Routing, views, tags, and workflows that scale",
-    ],
-  },
-  {
-    id: "process",
-    title: "Process",
-    headline: "An operating system for your customer experience.",
-    items: [
       "CX playbooks and SOPs",
       "Macro libraries and knowledge bases",
       "QA programs and escalation paths",
@@ -39,11 +33,23 @@ const services = [
   {
     id: "ai-automation",
     title: "AI & Automation",
-    headline: "Up to 80% of tickets answered by AI.",
+    headline: "Up to 70% of tickets answered by AI.",
     items: [
       "AI agent setup and tuning",
       "Testing against real, hard cases before customers see it",
       "A smooth handoff from AI to people",
+    ],
+  },
+  {
+    id: "orders-fulfillment",
+    title: "Orders & Fulfillment",
+    headline: "CX and operations, working as one.",
+    items: [
+      "Order flow across your store, warehouse, and 3PL",
+      "Clear ownership for delays, exceptions, and escalations",
+      "Returns, reships, and refunds tracked by cause and cost",
+      "Fraud review and chargeback process",
+      "Launch and peak season readiness",
     ],
   },
   {
@@ -107,13 +113,31 @@ const audience = [
   "In-house teams, outsourced teams, or both",
 ];
 
+const outcomes = [
+  {
+    title: "Fewer tickets to begin with",
+    description:
+      "Problems get fixed at the source, across shipping, product, and marketing.",
+  },
+  {
+    title: "One clear picture",
+    description:
+      "Leadership sees what customers are saying, what it costs, and who owns the fix.",
+  },
+  {
+    title: "Room to grow",
+    description:
+      "Your systems and AI take on the routine volume, so orders can grow faster than headcount.",
+  },
+];
+
 const faqs = [
   {
     q: "Do we need to switch platforms?",
     a: "Sometimes. Often the best move is optimizing what you have. Sometimes a migration is the better path. We'll tell you which, and handle it either way.",
   },
   {
-    q: "Is “up to 80%” realistic?",
+    q: "Is “up to 70%” realistic?",
     a: "It depends on your ticket mix. Order status, shipping, returns, account, and subscription questions are highly automatable. Complex issues and upset customers need people.",
   },
   {
@@ -205,7 +229,7 @@ export default function ServicesPage() {
             label="How we get you there"
             title="Platform, process, automation, and people, working together."
           />
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
             {services.map((service) => (
               <div
                 key={service.id}
@@ -236,7 +260,10 @@ export default function ServicesPage() {
       {/* How we work */}
       <section className="bg-gray-50">
         <div className="mx-auto max-w-6xl px-6 lg:px-8 py-20 md:py-24">
-          <SectionHeading title="How we work" />
+          <SectionHeading
+            label="How we work"
+            title="Four steps, start to finish."
+          />
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
             {steps.map((step, i) => (
               <div key={step.title} className="p-6">
@@ -270,6 +297,28 @@ export default function ServicesPage() {
               </li>
             ))}
           </ul>
+        </div>
+      </section>
+
+      {/* What you're building toward */}
+      <section className="bg-white">
+        <div className="mx-auto max-w-6xl px-6 lg:px-8 py-20 md:py-24">
+          <SectionHeading title="What you're building toward" />
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+            {outcomes.map((outcome) => (
+              <div
+                key={outcome.title}
+                className="rounded-xl border border-gray-200 bg-white p-6"
+              >
+                <h3 className="text-lg font-semibold text-navy mb-2">
+                  {outcome.title}
+                </h3>
+                <p className="text-gray-600 leading-relaxed">
+                  {outcome.description}
+                </p>
+              </div>
+            ))}
+          </div>
         </div>
       </section>
 

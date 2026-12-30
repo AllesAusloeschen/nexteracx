@@ -7,20 +7,21 @@ import { CTA } from "./cta";
 
 const services = [
   {
-    id: "platform",
-    title: "Platform",
-    description: "Help desk selection, setup, migrations, and integrations.",
-  },
-  {
-    id: "process",
-    title: "Process",
-    description: "Playbooks, SOPs, macros, knowledge bases, and QA.",
+    id: "platform-process",
+    title: "Platform & Process",
+    description:
+      "The right help desk, set up right, with playbooks your team will use.",
   },
   {
     id: "ai-automation",
     title: "AI & Automation",
     description:
       "AI that answers routine tickets, with a smooth handoff to people.",
+  },
+  {
+    id: "orders-fulfillment",
+    title: "Orders & Fulfillment",
+    description: "CX and operations, working as one.",
   },
   {
     id: "proactive-cx",
@@ -77,8 +78,8 @@ export default function HomePage() {
               Customer experience is moving from reactive to proactive, from
               manual to automated, from generic to personal. NextEraCX helps
               companies make that shift now, with the right platform, clean
-              processes, AI that answers up to 80% of tickets, and service that
-              gets ahead of the customer.
+              processes, AI that can answer up to 70% of tickets, and service
+              that gets ahead of the customer.
             </p>
             <CTAButton href={CTA.href}>{CTA.label}</CTAButton>
           </div>
@@ -101,6 +102,19 @@ export default function HomePage() {
               See how we get you there &rarr;
             </Link>
           </p>
+        </div>
+      </section>
+
+      {/* Where problems start */}
+      <section className="bg-white">
+        <div className="mx-auto max-w-4xl px-6 lg:px-8 py-20 md:py-24 text-center">
+          <SectionHeading title="Most support problems don't start in support." />
+          <p className="text-gray-600 text-lg leading-relaxed max-w-2xl mx-auto mb-8">
+            They start in fulfillment, product, marketing, and the systems in
+            between. We connect those teams, fix the cause, and build an
+            operation that holds up as you grow.
+          </p>
+          <CTAButton href="/services">See how we work</CTAButton>
         </div>
       </section>
 

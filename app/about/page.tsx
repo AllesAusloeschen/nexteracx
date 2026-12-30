@@ -37,6 +37,21 @@ export default function AboutPage() {
         </div>
       </section>
 
+      {/* Who you'll work with */}
+      <section className="bg-gray-50">
+        <div className="mx-auto max-w-3xl px-6 lg:px-8 py-20 md:py-24">
+          <SectionHeading title="Who you'll work with" />
+          <p className="text-gray-600 text-lg leading-relaxed">
+            I&apos;m Mathias Dorr, founder of Next Era CX. I&apos;ve spent
+            about 10 years building customer experience operations for consumer
+            brands and SaaS companies, from help desk and automation to
+            fulfillment and executive reporting. I started Next Era CX because
+            support can&apos;t fix what the rest of the business keeps
+            breaking. When you hire us, you work directly with me.
+          </p>
+        </div>
+      </section>
+
       {/* Who we are */}
       <section className="bg-white">
         <div className="mx-auto max-w-3xl px-6 lg:px-8 py-20 md:py-24 space-y-5 text-gray-600 text-lg leading-relaxed">
