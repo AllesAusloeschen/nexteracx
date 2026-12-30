@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import ClosingCTA from "../components/ClosingCTA";
 import SectionHeading from "../components/SectionHeading";
 
@@ -39,16 +40,26 @@ export default function AboutPage() {
 
       {/* Who you'll work with */}
       <section className="bg-gray-50">
-        <div className="mx-auto max-w-3xl px-6 lg:px-8 py-20 md:py-24">
+        <div className="mx-auto max-w-5xl px-6 lg:px-8 py-20 md:py-24">
           <SectionHeading title="Who you'll work with" />
-          <p className="text-gray-600 text-lg leading-relaxed">
-            I&apos;m Mathias Dorr, founder of Next Era CX. I&apos;ve spent
-            about 10 years building customer experience operations for consumer
-            brands and SaaS companies, from help desk and automation to
-            fulfillment and executive reporting. I started Next Era CX because
-            support can&apos;t fix what the rest of the business keeps
-            breaking. When you hire us, you work directly with me.
-          </p>
+          <div className="flex flex-col md:flex-row items-center gap-8 md:gap-12">
+            <Image
+              src="/mathias-dorr.jpg"
+              alt="Mathias Dorr, founder of Next Era CX"
+              width={800}
+              height={800}
+              sizes="288px"
+              className="w-56 md:w-72 h-auto flex-shrink-0 rounded-xl border border-gray-200"
+            />
+            <p className="text-gray-600 text-lg leading-relaxed">
+              I&apos;m Mathias Dorr, founder of Next Era CX. I&apos;ve spent
+              about 10 years building customer experience operations for consumer
+              brands and SaaS companies, from help desk and automation to
+              fulfillment and executive reporting. I started Next Era CX because
+              support can&apos;t fix what the rest of the business keeps
+              breaking. When you hire us, you work directly with me.
+            </p>
+          </div>
         </div>
       </section>
 
